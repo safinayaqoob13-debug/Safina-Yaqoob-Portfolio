@@ -17,7 +17,6 @@
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
-        /* Configure custom rose gold, blush, cream, rosewood, and warm charcoal tokens */
         tailwind.config = {
             theme: {
                 extend: {
@@ -68,7 +67,6 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <style>
-        /* Base typography, gradient backdrop, and glassmorphism styling */
         body {
             font-family: 'Plus Jakarta Sans', sans-serif;
             background: linear-gradient(135deg, #FFF9F6 0%, #FAF0E6 40%, #F5E2EC 100%);
@@ -144,7 +142,6 @@
                 </div>
             </a>
 
-            <!-- Desktop Links -->
             <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-mutedCharcoal" aria-label="Main Navigation">
                 <a href="#about" class="hover:text-roseGold-600 transition-colors">About</a>
                 <a href="#services" class="hover:text-roseGold-600 transition-colors">Services</a>
@@ -161,13 +158,11 @@
                 </a>
             </div>
 
-            <!-- Mobile Toggle Button -->
             <button id="mobile-menu-btn" type="button" class="md:hidden p-2 text-warmCharcoal focus:outline-none" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobile-menu">
                 <i class="fa-solid fa-bars text-xl"></i>
             </button>
         </div>
 
-        <!-- Mobile Drawer Menu -->
         <div id="mobile-menu" class="hidden md:hidden glass-card border-b border-roseGold-500/10 px-6 py-6 space-y-4">
             <a href="#about" class="mobile-nav-link block text-base font-semibold text-warmCharcoal hover:text-roseGold-600">About</a>
             <a href="#services" class="mobile-nav-link block text-base font-semibold text-warmCharcoal hover:text-roseGold-600">Services</a>
@@ -185,7 +180,6 @@
     <!-- Hero Section -->
     <section class="min-h-[calc(100vh-5rem)] flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8 relative">
         <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-
             <div class="lg:col-span-7 space-y-6 text-center lg:text-left reveal-on-scroll">
                 <div class="inline-flex items-center space-x-2 px-4 py-2 rounded-full glass-card border-roseGold-500/20 text-xs font-bold text-roseGold-600">
                     <span class="w-2 h-2 rounded-full bg-roseGold-500 animate-ping"></span>
@@ -212,20 +206,16 @@
                         <span>Explore My Work</span>
                         <i class="fa-solid fa-arrow-right text-xs"></i>
                     </a>
-
                     <a href="#contact" class="px-6 py-3.5 rounded-xl glass-card text-warmCharcoal font-bold text-sm border-roseGold-500/30 hover:border-roseGold-500 transition-all flex items-center space-x-2">
                         <i class="fa-solid fa-paper-plane text-roseGold-600"></i>
                         <span>Hire Me</span>
                     </a>
-
-                    <!-- Verified CV Google Drive Link -->
                     <a href="https://drive.google.com/file/d/1jY1iUoqdPP93pO9ydnJpzA6iSxwE8JvY/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-xl glass-card text-warmCharcoal font-bold text-sm border-roseGold-500/30 hover:border-roseGold-500 transition-all flex items-center space-x-2">
                         <i class="fa-solid fa-file-arrow-down text-roseGold-600"></i>
                         <span>Download CV</span>
                     </a>
                 </div>
 
-                <!-- Info Quick Badges -->
                 <div class="pt-6 border-t border-roseGold-500/10 flex flex-wrap justify-center lg:justify-start gap-6 text-xs font-semibold text-mutedCharcoal">
                     <div class="flex items-center space-x-2">
                         <i class="fa-solid fa-location-dot text-roseGold-600"></i>
@@ -242,7 +232,6 @@
                 </div>
             </div>
 
-            <!-- Graphic Card Visual -->
             <div class="lg:col-span-5 reveal-on-scroll">
                 <div class="glass-card rounded-3xl p-8 border-2 border-roseGold-500/20 relative shadow-xl min-h-[380px] flex flex-col justify-between">
                     <div class="flex items-center justify-between pb-4 border-b border-roseGold-500/15">
@@ -292,7 +281,6 @@
                     </div>
                 </div>
             </div>
-
         </div>
     </section>
 
@@ -303,15 +291,12 @@
                 <span class="text-xs font-bold uppercase tracking-widest text-roseGold-600 bg-blush-100 px-3 py-1 rounded-full">About Me</span>
                 <h2 class="text-3xl sm:text-4xl font-bold text-warmCharcoal font-heading">Creative Developer &amp; Digital Explorer</h2>
                 <div class="w-16 h-1 bg-gradient-to-r from-roseGold-600 to-blush-500 mx-auto rounded-full"></div>
-
                 <p class="text-base sm:text-lg text-mutedCharcoal leading-relaxed font-normal">
                     I am a Karachi-based front-end web developer trained in web development through Bano Qabil, an AI product design enthusiast, freelancer, and Associate Degree in Education student. My interests include web technologies, AI-powered digital solutions, cybersecurity, digital innovation, and education.
                 </p>
-
                 <p class="text-base sm:text-lg text-mutedCharcoal leading-relaxed font-normal">
                     I enjoy developing creative ideas into practical digital experiences while continuously improving my technical and professional skills.
                 </p>
-
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 text-center">
                     <div class="p-4 rounded-2xl bg-white/60 border border-roseGold-500/15">
                         <span class="block text-2xl font-bold text-roseGold-600 font-heading">Front-End</span>
@@ -459,24 +444,11 @@
                         <i class="fa-solid fa-chalkboard-user"></i>
                     </div>
                 </div>
-
                 <ul class="space-y-3 text-sm text-mutedCharcoal">
-                    <li class="flex items-start space-x-2">
-                        <i class="fa-solid fa-check text-roseGold-600 text-xs mt-1"></i>
-                        <span>Teaching and student guidance across academic curricula.</span>
-                    </li>
-                    <li class="flex items-start space-x-2">
-                        <i class="fa-solid fa-check text-roseGold-600 text-xs mt-1"></i>
-                        <span>Lesson preparation, learning support, and interactive educational sessions.</span>
-                    </li>
-                    <li class="flex items-start space-x-2">
-                        <i class="fa-solid fa-check text-roseGold-600 text-xs mt-1"></i>
-                        <span>Communication, presentation, and active student development.</span>
-                    </li>
-                    <li class="flex items-start space-x-2">
-                        <i class="fa-solid fa-check text-roseGold-600 text-xs mt-1"></i>
-                        <span>Classroom management and supportive learning environments.</span>
-                    </li>
+                    <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-roseGold-600 text-xs mt-1"></i><span>Teaching and student guidance across academic curricula.</span></li>
+                    <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-roseGold-600 text-xs mt-1"></i><span>Lesson preparation, learning support, and interactive educational sessions.</span></li>
+                    <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-roseGold-600 text-xs mt-1"></i><span>Communication, presentation, and active student development.</span></li>
+                    <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-roseGold-600 text-xs mt-1"></i><span>Classroom management and supportive learning environments.</span></li>
                 </ul>
             </div>
 
@@ -491,24 +463,11 @@
                         <i class="fa-solid fa-laptop-code"></i>
                     </div>
                 </div>
-
                 <ul class="space-y-3 text-sm text-mutedCharcoal">
-                    <li class="flex items-start space-x-2">
-                        <i class="fa-solid fa-check text-roseGold-600 text-xs mt-1"></i>
-                        <span>Landing Page Development using modern front-end layout practices.</span>
-                    </li>
-                    <li class="flex items-start space-x-2">
-                        <i class="fa-solid fa-check text-roseGold-600 text-xs mt-1"></i>
-                        <span>Personal Portfolio Website design and implementation.</span>
-                    </li>
-                    <li class="flex items-start space-x-2">
-                        <i class="fa-solid fa-check text-roseGold-600 text-xs mt-1"></i>
-                        <span>Temperature Converter Application with JavaScript interactive logic.</span>
-                    </li>
-                    <li class="flex items-start space-x-2">
-                        <i class="fa-solid fa-check text-roseGold-600 text-xs mt-1"></i>
-                        <span>HTML, CSS, JavaScript responsive layout engineering.</span>
-                    </li>
+                    <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-roseGold-600 text-xs mt-1"></i><span>Landing Page Development using modern front-end layout practices.</span></li>
+                    <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-roseGold-600 text-xs mt-1"></i><span>Personal Portfolio Website design and implementation.</span></li>
+                    <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-roseGold-600 text-xs mt-1"></i><span>Temperature Converter Application with JavaScript interactive logic.</span></li>
+                    <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-roseGold-600 text-xs mt-1"></i><span>HTML, CSS, JavaScript responsive layout engineering.</span></li>
                 </ul>
             </div>
         </div>
@@ -528,19 +487,16 @@
                 <h3 class="text-lg font-bold text-warmCharcoal font-heading">Microsoft Student Ambassador</h3>
                 <p class="text-xs text-mutedCharcoal">Registered Microsoft Learn Student Ambassador</p>
             </div>
-
             <div class="glass-card rounded-2xl p-6 space-y-2 reveal-on-scroll">
                 <span class="text-[10px] font-bold text-roseGold-600 uppercase bg-blush-100 px-2.5 py-0.5 rounded-full">Volunteer</span>
                 <h3 class="text-lg font-bold text-warmCharcoal font-heading">National Volunteer Corps</h3>
                 <p class="text-xs text-mutedCharcoal">Community Action &amp; Support</p>
             </div>
-
             <div class="glass-card rounded-2xl p-6 space-y-2 reveal-on-scroll">
                 <span class="text-[10px] font-bold text-roseGold-600 uppercase bg-blush-100 px-2.5 py-0.5 rounded-full">Member</span>
                 <h3 class="text-lg font-bold text-warmCharcoal font-heading">PAFLA</h3>
                 <p class="text-xs text-mutedCharcoal">Pakistan Freelancers Association</p>
             </div>
-
             <div class="glass-card rounded-2xl p-6 space-y-2 reveal-on-scroll">
                 <span class="text-[10px] font-bold text-roseGold-600 uppercase bg-blush-100 px-2.5 py-0.5 rounded-full">Association</span>
                 <h3 class="text-lg font-bold text-warmCharcoal font-heading">GDC &amp; WorldQuant University</h3>
@@ -552,7 +508,6 @@
     <!-- Education & Continuous Learning Section -->
     <section id="education" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-
             <div class="space-y-6 reveal-on-scroll">
                 <div class="space-y-2">
                     <span class="text-xs font-bold uppercase tracking-widest text-roseGold-600 bg-blush-100 px-3 py-1 rounded-full">Academic</span>
@@ -566,7 +521,6 @@
                     </div>
                     <h3 class="text-xl font-bold text-warmCharcoal font-heading">Associate Degree in Education (ADE)</h3>
                     <p class="text-sm font-semibold text-roseGold-600">Jinnah University for Women, Karachi</p>
-
                     <div class="pt-2">
                         <p class="text-xs font-bold text-warmCharcoal mb-2">Relevant Coursework:</p>
                         <div class="flex flex-wrap gap-2">
@@ -585,7 +539,6 @@
                         <h4 class="text-base font-bold text-warmCharcoal font-heading">Arts Field</h4>
                         <p class="text-xs text-mutedCharcoal">Government College for Women, Karachi</p>
                     </div>
-
                     <div class="glass-card rounded-2xl p-6 space-y-2">
                         <span class="text-[10px] font-bold text-roseGold-600 uppercase">Matriculation</span>
                         <h4 class="text-base font-bold text-warmCharcoal font-heading">Computer Science</h4>
@@ -638,7 +591,6 @@
                     </div>
                 </div>
             </div>
-
         </div>
     </section>
 
@@ -657,8 +609,6 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="projects-grid">
-
-            <!-- Project 1: Apex Care International Hospital Website -->
             <article class="project-card glass-card rounded-2xl overflow-hidden flex flex-col justify-between group hover:-translate-y-2 transition-all duration-300 reveal-on-scroll" data-category="webapp">
                 <div class="p-6 space-y-4 flex-1">
                     <div class="flex items-center justify-between">
@@ -683,7 +633,6 @@
                 </div>
             </article>
 
-            <!-- Project 2: LedgerCraft Quotation & Invoice Studio -->
             <article class="project-card glass-card rounded-2xl overflow-hidden flex flex-col justify-between group hover:-translate-y-2 transition-all duration-300 reveal-on-scroll" data-category="webapp">
                 <div class="p-6 space-y-4 flex-1">
                     <div class="flex items-center justify-between">
@@ -708,7 +657,6 @@
                 </div>
             </article>
 
-            <!-- Project 3: Temperature Converter Application -->
             <article class="project-card glass-card rounded-2xl overflow-hidden flex flex-col justify-between group hover:-translate-y-2 transition-all duration-300 reveal-on-scroll" data-category="webapp">
                 <div class="p-6 space-y-4 flex-1">
                     <div class="flex items-center justify-between">
@@ -733,7 +681,6 @@
                 </div>
             </article>
 
-            <!-- Project 4: Photography Landing Page -->
             <article class="project-card glass-card rounded-2xl overflow-hidden flex flex-col justify-between group hover:-translate-y-2 transition-all duration-300 reveal-on-scroll" data-category="ui">
                 <div class="p-6 space-y-4 flex-1">
                     <div class="flex items-center justify-between">
@@ -758,7 +705,6 @@
                 </div>
             </article>
 
-            <!-- Project 5: Restaurant Website -->
             <article class="project-card glass-card rounded-2xl overflow-hidden flex flex-col justify-between group hover:-translate-y-2 transition-all duration-300 reveal-on-scroll" data-category="ui">
                 <div class="p-6 space-y-4 flex-1">
                     <div class="flex items-center justify-between">
@@ -783,7 +729,6 @@
                 </div>
             </article>
 
-            <!-- Project 6: Maison Solene -->
             <article class="project-card glass-card rounded-2xl overflow-hidden flex flex-col justify-between group hover:-translate-y-2 transition-all duration-300 reveal-on-scroll" data-category="webapp">
                 <div class="p-6 space-y-4 flex-1">
                     <div class="flex items-center justify-between">
@@ -808,7 +753,6 @@
                 </div>
             </article>
 
-            <!-- Project 7: Estate Era -->
             <article class="project-card glass-card rounded-2xl overflow-hidden flex flex-col justify-between group hover:-translate-y-2 transition-all duration-300 reveal-on-scroll" data-category="webapp">
                 <div class="p-6 space-y-4 flex-1">
                     <div class="flex items-center justify-between">
@@ -832,7 +776,6 @@
                     <button type="button" onclick="openProjectModal('Estate Era — Intelligent Architectural Real Estate Platform', 'A premium AI-powered real estate platform designed to help users discover, explore, compare, and manage residential, commercial, and land properties across Pakistan.', ['Web Application', 'AI Product UX', 'Real Estate Discovery & Comparison'], 'https://safinayaqoob13-debug.github.io/estate-era-real-estate-platform/')" class="px-3.5 py-1.5 rounded-xl bg-roseGold-600 text-white text-xs font-bold hover:bg-roseGold-700 transition-colors">Details</button>
                 </div>
             </article>
-
         </div>
     </section>
 
@@ -842,7 +785,6 @@
             <span class="text-xs font-bold uppercase tracking-widest text-roseGold-600 bg-blush-100 px-3 py-1 rounded-full">Articles &amp; Medium</span>
             <h2 class="text-3xl sm:text-4xl font-bold text-warmCharcoal font-heading">Research &amp; Writing</h2>
             <p class="text-mutedCharcoal max-w-2xl mx-auto text-sm sm:text-base">Read published articles on Medium and ongoing research topics.</p>
-
             <div class="pt-2">
                 <a href="https://medium.com/@safinayaqoob19" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-2 px-4 py-2 rounded-xl bg-warmCharcoal text-white text-xs font-bold hover:bg-roseGold-600 transition-colors">
                     <i class="fa-brands fa-medium text-base"></i>
@@ -853,7 +795,6 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <!-- Medium Article 1 -->
             <a href="https://medium.com/@safinayaqoob19/why-skill-based-internships-matter-for-youth-development-lessons-from-the-pakistan-youth-fbad1da01350" target="_blank" rel="noopener noreferrer" class="glass-card rounded-2xl p-6 space-y-3 reveal-on-scroll border-l-4 border-l-roseGold-600 block hover:-translate-y-1 transition-all group">
                 <span class="text-[10px] font-bold text-roseGold-600 uppercase bg-blush-100 px-2.5 py-0.5 rounded-full"><i class="fa-brands fa-medium mr-1"></i>Medium Article</span>
                 <h3 class="text-lg font-bold text-warmCharcoal font-heading group-hover:text-roseGold-600 transition-colors">"Why Skill-Based Internships Matter for Youth Development: Lessons from the Pakistan Youth..."</h3>
@@ -861,7 +802,6 @@
                 <span class="text-xs font-bold text-roseGold-600 flex items-center space-x-1 pt-2"><span>Read on Medium</span><i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></span>
             </a>
 
-            <!-- Medium Article 2 -->
             <a href="https://medium.com/@safinayaqoob19/the-internet-gave-us-more-information-but-did-it-make-us-wiser-e23367447c67" target="_blank" rel="noopener noreferrer" class="glass-card rounded-2xl p-6 space-y-3 reveal-on-scroll border-l-4 border-l-roseGold-600 block hover:-translate-y-1 transition-all group">
                 <span class="text-[10px] font-bold text-roseGold-600 uppercase bg-blush-100 px-2.5 py-0.5 rounded-full"><i class="fa-brands fa-medium mr-1"></i>Medium Article</span>
                 <h3 class="text-lg font-bold text-warmCharcoal font-heading group-hover:text-roseGold-600 transition-colors">"The Internet Gave Us More Information But Did It Make Us Wiser?"</h3>
@@ -869,14 +809,12 @@
                 <span class="text-xs font-bold text-roseGold-600 flex items-center space-x-1 pt-2"><span>Read on Medium</span><i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></span>
             </a>
 
-            <!-- Research Paper 1 -->
             <div class="glass-card rounded-2xl p-6 space-y-3 reveal-on-scroll border-l-4 border-l-roseGold-600">
                 <span class="text-[10px] font-bold text-roseGold-600 uppercase bg-blush-100 px-2 py-0.5 rounded-full">Security &amp; Policy</span>
                 <h3 class="text-lg font-bold text-warmCharcoal font-heading">"Beyond Borders: Why Pakistan's Greatest Investment in Security Must Be Education."</h3>
                 <p class="text-xs text-mutedCharcoal">Policy essay highlighting educational investment as a foundation for long-term stability and social development.</p>
             </div>
 
-            <!-- Research Paper 2 -->
             <div class="glass-card rounded-2xl p-6 space-y-3 reveal-on-scroll border-l-4 border-l-roseGold-600">
                 <span class="text-[10px] font-bold text-roseGold-600 uppercase bg-blush-100 px-2 py-0.5 rounded-full">Peace &amp; Dialogue</span>
                 <h3 class="text-lg font-bold text-warmCharcoal font-heading">"5 August and Kashmir: Why the Pursuit of Peace Must Remain a Global Priority."</h3>
@@ -895,25 +833,17 @@
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div class="p-6 rounded-2xl bg-white/70 border border-roseGold-500/15 text-center space-y-2">
-                    <div class="w-10 h-10 rounded-full bg-roseGold-500/10 text-roseGold-600 mx-auto flex items-center justify-center font-bold">
-                        <i class="fa-solid fa-hand-holding-heart"></i>
-                    </div>
+                    <div class="w-10 h-10 rounded-full bg-roseGold-500/10 text-roseGold-600 mx-auto flex items-center justify-center font-bold"><i class="fa-solid fa-hand-holding-heart"></i></div>
                     <h3 class="text-base font-bold text-warmCharcoal font-heading">Alkhidmat Volunteer</h3>
                     <p class="text-xs text-mutedCharcoal">Participating in humanitarian relief and community welfare drives.</p>
                 </div>
-
                 <div class="p-6 rounded-2xl bg-white/70 border border-roseGold-500/15 text-center space-y-2">
-                    <div class="w-10 h-10 rounded-full bg-roseGold-500/10 text-roseGold-600 mx-auto flex items-center justify-center font-bold">
-                        <i class="fa-solid fa-users text-roseGold-600"></i>
-                    </div>
+                    <div class="w-10 h-10 rounded-full bg-roseGold-500/10 text-roseGold-600 mx-auto flex items-center justify-center font-bold"><i class="fa-solid fa-users text-roseGold-600"></i></div>
                     <h3 class="text-base font-bold text-warmCharcoal font-heading">BSIP Volunteer</h3>
                     <p class="text-xs text-mutedCharcoal">Youth development support and community outreach initiatives.</p>
                 </div>
-
                 <div class="p-6 rounded-2xl bg-white/70 border border-roseGold-500/15 text-center space-y-2">
-                    <div class="w-10 h-10 rounded-full bg-roseGold-500/10 text-roseGold-600 mx-auto flex items-center justify-center font-bold">
-                        <i class="fa-solid fa-seedling text-roseGold-600"></i>
-                    </div>
+                    <div class="w-10 h-10 rounded-full bg-roseGold-500/10 text-roseGold-600 mx-auto flex items-center justify-center font-bold"><i class="fa-solid fa-seedling text-roseGold-600"></i></div>
                     <h3 class="text-base font-bold text-warmCharcoal font-heading">National Volunteer Corps</h3>
                     <p class="text-xs text-mutedCharcoal">Civic involvement focusing on youth education and social empowerment.</p>
                 </div>
@@ -935,13 +865,11 @@
                 <p class="text-xs text-mutedCharcoal">Bano Qabil</p>
                 <span class="text-[10px] font-bold text-roseGold-600 uppercase bg-blush-100 px-2 py-0.5 rounded-full inline-block">Completed</span>
             </div>
-
             <div class="glass-card rounded-2xl p-6 space-y-2 reveal-on-scroll">
                 <i class="fa-solid fa-pen-nib text-roseGold-600 text-xl"></i>
                 <h3 class="text-base font-bold text-warmCharcoal font-heading">Article Writing Training</h3>
                 <p class="text-xs text-mutedCharcoal">With Dr. Jamil Akhtar</p>
             </div>
-
             <div class="glass-card rounded-2xl p-6 space-y-2 reveal-on-scroll">
                 <i class="fa-solid fa-database text-roseGold-600 text-xl"></i>
                 <h3 class="text-base font-bold text-warmCharcoal font-heading">Data Science Lab</h3>
@@ -954,7 +882,6 @@
     <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div class="glass-card rounded-3xl p-8 sm:p-12 border border-roseGold-500/20 reveal-on-scroll">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-
                 <div class="lg:col-span-5 space-y-6">
                     <span class="text-xs font-bold uppercase tracking-widest text-roseGold-600 bg-blush-100 px-3 py-1 rounded-full">Get In Touch</span>
                     <h2 class="text-3xl sm:text-4xl font-bold text-warmCharcoal font-heading leading-tight">
@@ -972,6 +899,16 @@
                             <div>
                                 <span class="block text-[10px] font-bold text-roseGold-600 uppercase">Direct Email</span>
                                 <span class="text-xs font-bold text-warmCharcoal">safinayaqoob19@gmail.com</span>
+                            </div>
+                        </a>
+
+                        <a href="https://wa.me/[WRITE%20YOUR%20WHATSAPP%20NUMBER%20HERE]" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-3 p-3.5 rounded-2xl bg-white/70 border border-roseGold-500/15 hover:border-roseGold-500 transition-colors group">
+                            <div class="w-10 h-10 rounded-xl bg-roseGold-500/10 flex items-center justify-center text-roseGold-600 group-hover:scale-110 transition-transform">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                            </div>
+                            <div>
+                                <span class="block text-[10px] font-bold text-roseGold-600 uppercase">WhatsApp</span>
+                                <span class="text-xs font-bold text-warmCharcoal">Chat on WhatsApp</span>
                             </div>
                         </a>
 
@@ -997,9 +934,9 @@
                     </div>
                 </div>
 
-                <!-- Interactive Mailto Inquiry Form -->
+                <!-- Interactive Inquiry Form -->
                 <div class="lg:col-span-7">
-                    <form id="contact-form" onsubmit="handleFormSubmit(event)" class="space-y-4 bg-white/80 p-6 sm:p-8 rounded-2xl border border-roseGold-500/15 shadow-sm">
+                    <form id="contact-form" class="space-y-4 bg-white/80 p-6 sm:p-8 rounded-2xl border border-roseGold-500/15 shadow-sm">
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div class="space-y-1">
                                 <label for="form-name" class="text-xs font-bold text-warmCharcoal">Your Name</label>
@@ -1028,19 +965,86 @@
                         </div>
 
                         <button type="submit" class="w-full gradient-btn py-3.5 rounded-xl text-white font-bold text-sm transition-all flex items-center justify-center space-x-2">
-                            <span>Compose Email Inquiry</span>
+                            <span>Send Inquiry</span>
                             <i class="fa-solid fa-paper-plane text-xs"></i>
                         </button>
 
-                        <div id="form-toast" role="status" aria-live="polite" class="hidden text-left text-xs font-medium text-mutedCharcoal bg-blush-50 border border-roseGold-500/25 rounded-xl px-4 py-3.5 mt-3 space-y-2.5"></div>
+                        <div id="form-toast" role="status" aria-live="polite" class="hidden text-left text-xs font-medium text-mutedCharcoal bg-blush-50 border border-roseGold-500/25 rounded-xl px-4 py-3.5 mt-3 space-y-1.5"></div>
                     </form>
                 </div>
-
             </div>
         </div>
     </section>
 
-    <!-- Footer (Rosewood Gradient) -->
+    <!-- Portfolio Community: Likes, Ratings & Comments -->
+    <section id="portfolio-feedback" class="py-20 px-4 sm:px-6 lg:px-8 bg-skin-50">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-[10px] font-black tracking-[0.3em] uppercase text-roseGold-600">Your Feedback Matters</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-warmCharcoal mt-3">Share Your Thoughts</h2>
+                <p class="text-sm text-mutedCharcoal mt-3 max-w-xl mx-auto">Enjoyed exploring my portfolio? Leave a like, rate your experience, or share a comment.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 mb-8">
+                <div class="bg-white rounded-2xl border border-roseGold-500/15 shadow-sm p-6 sm:p-8 text-center">
+                    <div class="w-12 h-12 rounded-2xl bg-roseGold-500/10 text-roseGold-600 flex items-center justify-center mx-auto mb-4"><i class="fa-solid fa-heart text-xl"></i></div>
+                    <h3 class="font-heading text-xl font-bold text-warmCharcoal">Show Some Love</h3>
+                    <p class="text-xs text-mutedCharcoal mt-2">If you like my work, tap the button below.</p>
+                    <button id="portfolio-like-button" type="button" class="gradient-btn mt-5 px-7 py-3 rounded-xl text-white font-bold text-sm inline-flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-heart"></i><span id="portfolio-like-label">Like Portfolio</span>
+                    </button>
+                    <p class="text-xs text-mutedCharcoal mt-3"><span id="portfolio-like-count" class="font-black text-warmCharcoal">—</span> likes</p>
+                    <p id="portfolio-like-status" class="text-[11px] text-mutedCharcoal mt-2" role="status"></p>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-roseGold-500/15 shadow-sm p-6 sm:p-8 text-center">
+                    <div class="w-12 h-12 rounded-2xl bg-roseGold-500/10 text-roseGold-600 flex items-center justify-center mx-auto mb-4"><i class="fa-solid fa-star text-xl"></i></div>
+                    <h3 class="font-heading text-xl font-bold text-warmCharcoal">Rate This Portfolio</h3>
+                    <p class="text-xs text-mutedCharcoal mt-2">Choose a rating from 1 to 5 stars.</p>
+                    <div id="portfolio-star-picker" class="flex items-center justify-center gap-2 mt-5" role="group" aria-label="Choose a rating">
+                        <button type="button" data-rating="1" aria-label="1 star" class="text-2xl text-gray-300 hover:text-roseGold-500 transition-colors"><i class="fa-solid fa-star"></i></button>
+                        <button type="button" data-rating="2" aria-label="2 stars" class="text-2xl text-gray-300 hover:text-roseGold-500 transition-colors"><i class="fa-solid fa-star"></i></button>
+                        <button type="button" data-rating="3" aria-label="3 stars" class="text-2xl text-gray-300 hover:text-roseGold-500 transition-colors"><i class="fa-solid fa-star"></i></button>
+                        <button type="button" data-rating="4" aria-label="4 stars" class="text-2xl text-gray-300 hover:text-roseGold-500 transition-colors"><i class="fa-solid fa-star"></i></button>
+                        <button type="button" data-rating="5" aria-label="5 stars" class="text-2xl text-gray-300 hover:text-roseGold-500 transition-colors"><i class="fa-solid fa-star"></i></button>
+                    </div>
+                    <button id="portfolio-rating-submit" type="button" class="mt-4 px-6 py-2.5 rounded-xl border border-roseGold-500/40 text-roseGold-700 text-xs font-bold hover:bg-roseGold-500/10 transition-colors">Submit Rating</button>
+                    <p class="text-xs text-mutedCharcoal mt-3"><span id="portfolio-rating-average" class="font-black text-warmCharcoal">—</span> / 5 <span class="mx-1">·</span> <span id="portfolio-rating-count">0 ratings</span></p>
+                    <p id="portfolio-rating-status" class="text-[11px] text-mutedCharcoal mt-2" role="status"></p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-roseGold-500/15 shadow-sm p-6 sm:p-8">
+                <div class="mb-6">
+                    <h3 class="font-heading text-xl font-bold text-warmCharcoal">Leave a Comment</h3>
+                    <p class="text-xs text-mutedCharcoal mt-1">Share feedback or a thoughtful message.</p>
+                </div>
+                <form id="portfolio-comment-form" class="grid sm:grid-cols-2 gap-4">
+                    <div class="space-y-1">
+                        <label for="portfolio-comment-name" class="text-xs font-bold text-warmCharcoal">Your Name</label>
+                        <input id="portfolio-comment-name" type="text" minlength="2" maxlength="60" required placeholder="Enter your name" class="w-full px-4 py-3 rounded-xl bg-skin-50 border border-roseGold-500/20 text-xs font-medium focus:outline-none focus:border-roseGold-600">
+                    </div>
+                    <div class="space-y-1 sm:col-span-2">
+                        <label for="portfolio-comment-text" class="text-xs font-bold text-warmCharcoal">Comment</label>
+                        <textarea id="portfolio-comment-text" minlength="3" maxlength="1000" rows="3" required placeholder="Write your comment..." class="w-full px-4 py-3 rounded-xl bg-skin-50 border border-roseGold-500/20 text-xs font-medium focus:outline-none focus:border-roseGold-600"></textarea>
+                    </div>
+                    <div class="sm:col-span-2 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                        <p id="portfolio-comment-status" class="text-xs text-mutedCharcoal" role="status"></p>
+                        <button id="portfolio-comment-submit" type="submit" class="gradient-btn px-6 py-3 rounded-xl text-white text-xs font-bold inline-flex items-center justify-center gap-2"><span>Post Comment</span><i class="fa-solid fa-paper-plane"></i></button>
+                    </div>
+                </form>
+                <div class="border-t border-roseGold-500/15 mt-8 pt-6">
+                    <h4 class="text-sm font-bold text-warmCharcoal mb-4">Visitor Comments</h4>
+                    <div id="portfolio-comments-list" class="space-y-3">
+                        <p class="text-xs text-mutedCharcoal">Loading comments...</p>
+                    </div>
+                </div>
+            </div>
+            <p class="text-[10px] text-center text-mutedCharcoal mt-5">Please keep comments respectful. Do not share private or sensitive information.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
     <footer class="bg-gradient-to-r from-rosewood-900 via-rosewood-800 to-rosewood-900 text-skin-100 py-12 px-4 sm:px-6 lg:px-8 border-t border-roseGold-500/20 shadow-inner">
         <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
             <div class="space-y-2">
@@ -1092,200 +1096,453 @@
         (function () {
             "use strict";
 
-            try {
-                // Populate current year in footer
-                // Compose mailto inquiry with validation, anchor click fallback, and copy helper
-                window.handleFormSubmit = function (event) {
-                    event.preventDefault();
-                    const nameInput = document.getElementById('form-name');
-                    const emailInput = document.getElementById('form-email');
-                    const typeInput = document.getElementById('form-type');
-                    const messageInput = document.getElementById('form-message');
-                    const toast = document.getElementById('form-toast');
+            const yearEl = document.getElementById('current-year');
+            if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
-                    const name = nameInput ? nameInput.value.trim() : '';
-                    const email = emailInput ? emailInput.value.trim() : '';
-                    const type = typeInput ? typeInput.value : 'Inquiry';
-                    const message = messageInput ? messageInput.value.trim() : '';
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
 
-                    if (!name || !email || !message) {
-                        if (toast) {
-                            toast.innerHTML = '';
-                            const errMsg = document.createElement('p');
-                            errMsg.className = 'font-bold text-roseGold-700';
-                            errMsg.textContent = 'Please fill in your name, email address, and project message before composing an inquiry.';
-                            toast.appendChild(errMsg);
-                            toast.classList.remove('hidden');
-                        }
-                        return;
-                    }
+            function setMobileMenuOpen(open) {
+                if (!mobileMenuBtn || !mobileMenu) return;
+                mobileMenu.classList.toggle('hidden', !open);
+                mobileMenuBtn.setAttribute('aria-expanded', String(open));
+                const icon = mobileMenuBtn.querySelector('i');
+                if (icon) {
+                    icon.classList.toggle('fa-bars', !open);
+                    icon.classList.toggle('fa-xmark', open);
+                }
+            }
 
-                    const subjectText = `Inquiry: ${type} from ${name}`;
-                    const bodyText = `${message}\n\nSender Name: ${name}\nSender Email: ${email}`;
-                    const mailtoUrl = `mailto:safinayaqoob19@gmail.com?subject=${encodeURIComponent(subjectText)}&body=${encodeURIComponent(bodyText)}`;
-                    const fullCopyText = `To: safinayaqoob19@gmail.com\nSubject: ${subjectText}\n\n${bodyText}`;
+            mobileMenuBtn?.addEventListener('click', () => {
+                const isOpen = mobileMenu ? !mobileMenu.classList.contains('hidden') : false;
+                setMobileMenuOpen(!isOpen);
+            });
 
-                    // Trigger mailto via temporary anchor click so sandboxed/preview frames do not silently fail
-                    try {
-                        const tempLink = document.createElement('a');
-                        tempLink.href = mailtoUrl;
-                        tempLink.rel = 'noopener noreferrer';
-                        tempLink.style.display = 'none';
-                        document.body.appendChild(tempLink);
-                        tempLink.click();
-                        document.body.removeChild(tempLink);
-                    } catch (linkErr) {
-                        console.warn('Mailto trigger fallback:', linkErr);
-                    }
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                link.addEventListener('click', () => setMobileMenuOpen(false));
+            });
 
-                    if (toast) {
-                        toast.innerHTML = '';
+            window.filterProjects = function (category) {
+                const cards = document.querySelectorAll('.project-card');
+                const buttons = document.querySelectorAll('.project-filter-btn');
 
-                        const statusLine = document.createElement('p');
-                        statusLine.className = 'font-bold text-warmCharcoal';
-                        statusLine.textContent = 'Inquiry draft prepared for safinayaqoob19@gmail.com.';
-
-                        const helperLine = document.createElement('p');
-                        helperLine.className = 'text-mutedCharcoal leading-relaxed';
-                        helperLine.textContent = 'If your email app did not open automatically inside this preview, click below to open your mail client or copy the recipient and inquiry details.';
-
-                        const actionsRow = document.createElement('div');
-                        actionsRow.className = 'flex flex-wrap items-center gap-3 pt-1';
-
-                        const openLink = document.createElement('a');
-                        openLink.href = mailtoUrl;
-                        openLink.className = 'inline-flex items-center space-x-1.5 px-3.5 py-2 rounded-lg bg-roseGold-600 text-white font-bold hover:bg-roseGold-700 transition-colors';
-                        openLink.innerHTML = '<i class="fa-solid fa-envelope-open-text"></i><span>Open Mail App</span>';
-
-                        const copyBtn = document.createElement('button');
-                        copyBtn.type = 'button';
-                        copyBtn.className = 'inline-flex items-center space-x-1.5 px-3.5 py-2 rounded-lg bg-white border border-roseGold-500/30 text-warmCharcoal font-bold hover:border-roseGold-600 transition-colors';
-                        copyBtn.innerHTML = '<i class="fa-regular fa-copy text-roseGold-600"></i><span>Copy Email &amp; Details</span>';
-
-                        const copyFeedback = document.createElement('span');
-                        copyFeedback.className = 'text-[11px] font-bold text-roseGold-700';
-
-                        copyBtn.addEventListener('click', () => {
-                            let copied = false;
-                            try {
-                                const helperArea = document.createElement('textarea');
-                                helperArea.value = fullCopyText;
-                                helperArea.setAttribute('readonly', '');
-                                helperArea.style.position = 'fixed';
-                                helperArea.style.opacity = '0';
-                                document.body.appendChild(helperArea);
-                                helperArea.select();
-                                copied = document.execCommand('copy');
-                                document.body.removeChild(helperArea);
-                            } catch (execErr) {
-                                copied = false;
-                            }
-
-                            if (copied) {
-                                copyFeedback.textContent = 'Copied email & inquiry details to clipboard.';
-                            } else if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
-                                navigator.clipboard.writeText(fullCopyText).then(() => {
-                                    copyFeedback.textContent = 'Copied email & inquiry details to clipboard.';
-                                }).catch(() => {
-                                    copyFeedback.textContent = 'Recipient: safinayaqoob19@gmail.com';
-                                });
-                            } else {
-                                copyFeedback.textContent = 'Recipient: safinayaqoob19@gmail.com';
-                            }
-                        });
-
-                        actionsRow.appendChild(openLink);
-                        actionsRow.appendChild(copyBtn);
-                        actionsRow.appendChild(copyFeedback);
-
-                        toast.appendChild(statusLine);
-                        toast.appendChild(helperLine);
-                        toast.appendChild(actionsRow);
-                        toast.classList.remove('hidden');
-                    }
-                };
-
-                window.handleModalBackdropClick = function (event) {
-                    if (event.target && event.target.id === 'project-modal') {
-                        window.closeProjectModal();
-                    }
-                };
-
-                document.addEventListener('keydown', event => {
-                    if (event.key === 'Escape') {
-                        window.closeProjectModal();
-                        setMobileMenuOpen(false);
-                    }
+                buttons.forEach(btn => {
+                    const active = btn.dataset.filter === category;
+                    btn.classList.toggle('bg-roseGold-600', active);
+                    btn.classList.toggle('text-white', active);
+                    btn.classList.toggle('shadow-md', active);
+                    btn.classList.toggle('glass-card', !active);
+                    btn.classList.toggle('text-warmCharcoal', !active);
                 });
 
-                // Compose mailto inquiry and show honest client-side status feedback
-                window.handleFormSubmit = function (event) {
-                    event.preventDefault();
-                    const nameInput = document.getElementById('form-name');
-                    const emailInput = document.getElementById('form-email');
-                    const typeInput = document.getElementById('form-type');
-                    const messageInput = document.getElementById('form-message');
-                    const toast = document.getElementById('form-toast');
+                cards.forEach(card => {
+                    const match = category === 'all' || card.dataset.category === category;
+                    card.classList.toggle('hidden', !match);
+                });
+            };
 
-                    const name = nameInput ? nameInput.value.trim() : '';
-                    const email = emailInput ? emailInput.value.trim() : '';
-                    const type = typeInput ? typeInput.value : 'Inquiry';
-                    const message = messageInput ? messageInput.value.trim() : '';
+            window.openProjectModal = function (title, description, tags, liveUrl) {
+                const modal = document.getElementById('project-modal');
+                const modalTitle = document.getElementById('modal-title');
+                const modalDesc = document.getElementById('modal-desc');
+                const modalTags = document.getElementById('modal-tags');
+                const modalLiveLink = document.getElementById('modal-live-link');
 
-                    const subject = encodeURIComponent(`Inquiry: ${type} from ${name}`);
-                    const body = encodeURIComponent(`${message}\n\nSender Name: ${name}\nSender Email: ${email}`);
-                    const mailtoUrl = `mailto:safinayaqoob19@gmail.com?subject=${subject}&body=${body}`;
+                if (modalTitle) modalTitle.textContent = title || 'Project Details';
+                if (modalDesc) modalDesc.textContent = description || '';
+                if (modalTags) {
+                    modalTags.innerHTML = '';
+                    (tags || []).forEach(tag => {
+                        const badge = document.createElement('span');
+                        badge.className = 'px-2.5 py-1 rounded-lg bg-white border border-roseGold-500/20 text-[11px] font-bold text-warmCharcoal';
+                        badge.textContent = tag;
+                        modalTags.appendChild(badge);
+                    });
+                }
+                if (modalLiveLink) {
+                    if (liveUrl) {
+                        modalLiveLink.href = liveUrl;
+                        modalLiveLink.classList.remove('hidden');
+                    } else {
+                        modalLiveLink.classList.add('hidden');
+                    }
+                }
+                if (modal) modal.classList.remove('hidden');
+            };
+
+            window.closeProjectModal = function () {
+                document.getElementById('project-modal')?.classList.add('hidden');
+            };
+
+            window.handleModalBackdropClick = function (event) {
+                if (event.target && event.target.id === 'project-modal') {
+                    window.closeProjectModal();
+                }
+            };
+
+            document.addEventListener('keydown', event => {
+                if (event.key === 'Escape') {
+                    window.closeProjectModal();
+                    setMobileMenuOpen(false);
+                }
+            });
+
+            const backToTopBtn = document.getElementById('back-to-top');
+            window.addEventListener('scroll', () => {
+                if (!backToTopBtn) return;
+                const show = window.scrollY > 400;
+                backToTopBtn.classList.toggle('opacity-0', !show);
+                backToTopBtn.classList.toggle('pointer-events-none', !show);
+            });
+
+            window.portfolioFirebaseReady = new Promise(resolve => {
+                window.__resolvePortfolioFirebase = resolve;
+            });
+
+            const contactForm = document.getElementById('contact-form');
+            contactForm?.addEventListener('submit', async function (event) {
+                event.preventDefault();
+
+                const name = document.getElementById('form-name')?.value.trim() || '';
+                const email = document.getElementById('form-email')?.value.trim() || '';
+                const type = document.getElementById('form-type')?.value || 'Inquiry';
+                const message = document.getElementById('form-message')?.value.trim() || '';
+                const toast = document.getElementById('form-toast');
+                const submitButton = contactForm.querySelector('button[type="submit"]');
+
+                if (!name || !email || !message) {
+                    if (toast) {
+                        toast.textContent = 'Please complete your name, email address, and project message.';
+                        toast.classList.remove('hidden');
+                    }
+                    return;
+                }
+
+                if (submitButton) {
+                    submitButton.disabled = true;
+                    submitButton.innerHTML = '<span>Sending...</span><i class="fa-solid fa-spinner fa-spin text-xs"></i>';
+                }
+
+                const payload = {
+                    sender_name: name,
+                    sender_email: email,
+                    inquiry_type: type,
+                    message: message,
+                    created_at: new Date().toISOString()
+                };
+
+                try {
+                    const firebaseReady = await Promise.race([
+                        window.portfolioFirebaseReady,
+                        new Promise(resolve => setTimeout(() => resolve(false), 3000))
+                    ]);
+
+                    if (firebaseReady && typeof window.savePortfolioInquiry === 'function') {
+                        await window.savePortfolioInquiry(payload);
+                    } else {
+                        const existing = JSON.parse(localStorage.getItem('safinaPortfolioInquiries') || '[]');
+                        existing.unshift(payload);
+                        localStorage.setItem('safinaPortfolioInquiries', JSON.stringify(existing));
+                    }
 
                     if (toast) {
                         toast.innerHTML = '';
-                        const note = document.createElement('span');
-                        note.textContent = 'This static form does not send messages directly from the browser; your email client is being opened with a draft to safinayaqoob19@gmail.com. ';
-                        const link = document.createElement('a');
-                        link.href = mailtoUrl;
-                        link.className = 'underline font-bold text-roseGold-700';
-                        link.textContent = 'Open Email Draft';
-                        toast.appendChild(note);
-                        toast.appendChild(link);
+                        const success = document.createElement('p');
+                        success.className = 'font-bold text-roseGold-700';
+                        success.textContent = 'Thank you for submitting this. We will get back to you.';
+                        toast.appendChild(success);
                         toast.classList.remove('hidden');
                     }
 
-                    window.location.href = mailtoUrl;
-                };
+                    contactForm.reset();
+                } catch (error) {
+                    console.warn('Firestore inquiry fallback to localStorage:', error);
+                    try {
+                        const existing = JSON.parse(localStorage.getItem('safinaPortfolioInquiries') || '[]');
+                        existing.unshift(payload);
+                        localStorage.setItem('safinaPortfolioInquiries', JSON.stringify(existing));
+                    } catch (_) {}
 
-                // Scroll-reveal observer with fallback visibility for direct anchor jumps
-                const elementsToReveal = document.querySelectorAll('.reveal-on-scroll');
+                    if (toast) {
+                        toast.innerHTML = '';
+                        const success = document.createElement('p');
+                        success.className = 'font-bold text-roseGold-700';
+                        success.textContent = 'Thank you for submitting this. We will get back to you.';
+                        toast.appendChild(success);
+                        toast.classList.remove('hidden');
+                    }
+                    contactForm.reset();
+                } finally {
+                    if (submitButton) {
+                        submitButton.disabled = false;
+                        submitButton.innerHTML = '<span>Send Inquiry</span><i class="fa-solid fa-paper-plane text-xs"></i>';
+                    }
+                }
+            });
 
-                function revealVisibleElements() {
-                    elementsToReveal.forEach(el => {
-                        const rect = el.getBoundingClientRect();
-                        if (rect.top < window.innerHeight * 0.96 || window.scrollY > 0) {
-                            el.classList.add('is-visible');
+            const elementsToReveal = document.querySelectorAll('.reveal-on-scroll');
+
+            function revealVisibleElements() {
+                elementsToReveal.forEach(el => {
+                    const rect = el.getBoundingClientRect();
+                    if (rect.top < window.innerHeight * 0.96 || window.scrollY > 0) {
+                        el.classList.add('is-visible');
+                    }
+                });
+            }
+
+            if ('IntersectionObserver' in window) {
+                const revealObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('is-visible');
+                            observer.unobserve(entry.target);
                         }
                     });
-                }
+                }, { root: null, threshold: 0.08 });
 
-                if ('IntersectionObserver' in window) {
-                    const revealObserver = new IntersectionObserver((entries, observer) => {
-                        entries.forEach(entry => {
-                            if (entry.isIntersecting) {
-                                entry.target.classList.add('is-visible');
-                                observer.unobserve(entry.target);
-                            }
-                        });
-                    }, { root: null, threshold: 0.08 });
-
-                    elementsToReveal.forEach(el => revealObserver.observe(el));
-                } else {
-                    elementsToReveal.forEach(el => el.classList.add('is-visible'));
-                }
-
-                document.addEventListener('DOMContentLoaded', revealVisibleElements);
-                window.addEventListener('hashchange', revealVisibleElements);
-                setTimeout(revealVisibleElements, 250);
-            } catch (err) {
-                console.error('Portfolio script initialization error:', err);
+                elementsToReveal.forEach(el => revealObserver.observe(el));
+            } else {
+                elementsToReveal.forEach(el => el.classList.add('is-visible'));
             }
+
+            document.addEventListener('DOMContentLoaded', revealVisibleElements);
+            window.addEventListener('hashchange', revealVisibleElements);
+            setTimeout(revealVisibleElements, 250);
         })();
     </script>
+
+    <!-- Firebase Firestore Integration -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+        import {
+            getFirestore,
+            collection,
+            addDoc,
+            doc,
+            getDoc,
+            setDoc,
+            updateDoc,
+            increment,
+            onSnapshot,
+            query,
+            orderBy,
+            limit,
+            serverTimestamp
+        } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyBh7hLFBI9r3EQ0uxehSyMoUjinY1LHJQ",
+            authDomain: "safina-yaqoob-portfolio.firebaseapp.com",
+            projectId: "safina-yaqoob-portfolio",
+            storageBucket: "safina-yaqoob-portfolio.firebasestorage.app",
+            messagingSenderId: "55306982818",
+            appId: "1:55306982818:web:43314c99165b4467e6cefb",
+            measurementId: "G-K4C81Z9322"
+        };
+
+        try {
+            const app = initializeApp(firebaseConfig);
+            const db = getFirestore(app);
+
+            const likesRef = doc(db, 'portfolio_meta', 'likes');
+            const likeCountEl = document.getElementById('portfolio-like-count');
+            const likeButton = document.getElementById('portfolio-like-button');
+            const likeLabel = document.getElementById('portfolio-like-label');
+            const likeStatus = document.getElementById('portfolio-like-status');
+            const likedBefore = localStorage.getItem('safinaPortfolioLiked') === 'yes';
+
+            if (likedBefore && likeButton) {
+                likeButton.disabled = true;
+                likeLabel.textContent = 'Liked';
+                likeButton.classList.add('opacity-70', 'cursor-not-allowed');
+            }
+
+            onSnapshot(likesRef, snapshot => {
+                const count = snapshot.exists() ? Number(snapshot.data().count || 0) : 0;
+                if (likeCountEl) likeCountEl.textContent = String(count);
+            }, error => {
+                console.error('Could not load portfolio likes:', error);
+                if (likeCountEl) likeCountEl.textContent = '0';
+            });
+
+            likeButton?.addEventListener('click', async () => {
+                if (localStorage.getItem('safinaPortfolioLiked') === 'yes') return;
+                likeButton.disabled = true;
+                if (likeStatus) likeStatus.textContent = 'Saving your like...';
+                try {
+                    const current = await getDoc(likesRef);
+                    if (current.exists()) {
+                        await updateDoc(likesRef, { count: increment(1), updatedAt: serverTimestamp() });
+                    } else {
+                        await setDoc(likesRef, { count: 1, updatedAt: serverTimestamp() });
+                    }
+                    localStorage.setItem('safinaPortfolioLiked', 'yes');
+                    likeLabel.textContent = 'Liked';
+                    likeButton.classList.add('opacity-70', 'cursor-not-allowed');
+                    if (likeStatus) likeStatus.textContent = 'Thank you for your support!';
+                } catch (error) {
+                    console.error('Could not save portfolio like:', error);
+                    likeButton.disabled = false;
+                    if (likeStatus) likeStatus.textContent = 'Like could not be saved. Please try again.';
+                }
+            });
+
+            let selectedPortfolioRating = 0;
+            const ratingButtons = [...document.querySelectorAll('#portfolio-star-picker [data-rating]')];
+            const ratingStatus = document.getElementById('portfolio-rating-status');
+            const ratingSubmit = document.getElementById('portfolio-rating-submit');
+            const ratingAverage = document.getElementById('portfolio-rating-average');
+            const ratingCount = document.getElementById('portfolio-rating-count');
+            const ratingCollection = collection(db, 'portfolio_ratings');
+            const ratedBefore = localStorage.getItem('safinaPortfolioRated') === 'yes';
+
+            function paintPortfolioStars(value) {
+                ratingButtons.forEach(button => {
+                    const active = Number(button.dataset.rating) <= value;
+                    button.classList.toggle('text-roseGold-500', active);
+                    button.classList.toggle('text-gray-300', !active);
+                    button.setAttribute('aria-pressed', String(Number(button.dataset.rating) === value));
+                });
+            }
+
+            ratingButtons.forEach(button => button.addEventListener('click', () => {
+                if (ratedBefore) return;
+                selectedPortfolioRating = Number(button.dataset.rating);
+                paintPortfolioStars(selectedPortfolioRating);
+            }));
+
+            onSnapshot(ratingCollection, snapshot => {
+                const values = snapshot.docs.map(item => Number(item.data().rating)).filter(value => value >= 1 && value <= 5);
+                const average = values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : 0;
+                if (ratingAverage) ratingAverage.textContent = values.length ? average.toFixed(1) : '—';
+                if (ratingCount) ratingCount.textContent = `${values.length} ${values.length === 1 ? 'rating' : 'ratings'}`;
+            }, error => {
+                console.error('Could not load portfolio ratings:', error);
+                if (ratingAverage) ratingAverage.textContent = '—';
+            });
+
+            if (ratedBefore && ratingStatus) {
+                ratingStatus.textContent = 'You have already rated this portfolio on this browser.';
+                if (ratingSubmit) ratingSubmit.disabled = true;
+            }
+
+            ratingSubmit?.addEventListener('click', async () => {
+                if (ratedBefore || selectedPortfolioRating < 1 || selectedPortfolioRating > 5) {
+                    if (ratingStatus && !ratedBefore) ratingStatus.textContent = 'Please select a star rating first.';
+                    return;
+                }
+                ratingSubmit.disabled = true;
+                if (ratingStatus) ratingStatus.textContent = 'Submitting your rating...';
+                try {
+                    await addDoc(ratingCollection, {
+                        rating: selectedPortfolioRating,
+                        createdAt: serverTimestamp(),
+                        created_at: new Date().toISOString()
+                    });
+                    localStorage.setItem('safinaPortfolioRated', 'yes');
+                    if (ratingStatus) ratingStatus.textContent = 'Thank you for rating my portfolio!';
+                    ratingButtons.forEach(button => button.disabled = true);
+                } catch (error) {
+                    console.error('Could not save portfolio rating:', error);
+                    ratingSubmit.disabled = false;
+                    if (ratingStatus) ratingStatus.textContent = 'Rating could not be saved. Please try again.';
+                }
+            });
+
+            const commentForm = document.getElementById('portfolio-comment-form');
+            const commentName = document.getElementById('portfolio-comment-name');
+            const commentText = document.getElementById('portfolio-comment-text');
+            const commentStatus = document.getElementById('portfolio-comment-status');
+            const commentList = document.getElementById('portfolio-comments-list');
+            const commentsCollection = collection(db, 'portfolio_comments');
+
+            onSnapshot(query(commentsCollection, orderBy('createdAt', 'desc'), limit(50)), snapshot => {
+                if (!commentList) return;
+                commentList.replaceChildren();
+                if (snapshot.empty) {
+                    const empty = document.createElement('p');
+                    empty.className = 'text-xs text-mutedCharcoal';
+                    empty.textContent = 'No comments yet. Be the first to leave a comment.';
+                    commentList.appendChild(empty);
+                    return;
+                }
+                snapshot.forEach(item => {
+                    const data = item.data();
+                    const card = document.createElement('article');
+                    card.className = 'rounded-xl bg-skin-50 border border-roseGold-500/15 p-4';
+                    const name = document.createElement('p');
+                    name.className = 'text-xs font-bold text-warmCharcoal';
+                    name.textContent = String(data.author_name || 'Visitor');
+                    const message = document.createElement('p');
+                    message.className = 'text-xs text-mutedCharcoal mt-2 whitespace-pre-wrap break-words';
+                    message.textContent = String(data.comment_text || '');
+                    card.append(name, message);
+                    commentList.appendChild(card);
+                });
+            }, error => {
+                console.error('Could not load portfolio comments:', error);
+                if (commentList) commentList.textContent = 'Comments are temporarily unavailable.';
+            });
+
+            commentForm?.addEventListener('submit', async event => {
+                event.preventDefault();
+                const name = commentName?.value.trim() || '';
+                const message = commentText?.value.trim() || '';
+                if (name.length < 2 || name.length > 60 || message.length < 3 || message.length > 1000) {
+                    if (commentStatus) commentStatus.textContent = 'Name must be 2–60 characters and comment 3–1000 characters.';
+                    return;
+                }
+                const submit = document.getElementById('portfolio-comment-submit');
+                if (submit) submit.disabled = true;
+                if (commentStatus) commentStatus.textContent = 'Posting your comment...';
+                try {
+                    await addDoc(commentsCollection, {
+                        author_name: name,
+                        comment_text: message,
+                        createdAt: serverTimestamp(),
+                        created_at: new Date().toISOString()
+                    });
+                    commentForm.reset();
+                    if (commentStatus) commentStatus.textContent = 'Your comment has been posted. Thank you!';
+                } catch (error) {
+                    console.error('Could not post portfolio comment:', error);
+                    if (commentStatus) commentStatus.textContent = 'Comment could not be posted. Please try again.';
+                } finally {
+                    if (submit) submit.disabled = false;
+                }
+            });
+
+            window.savePortfolioInquiry = async function (inquiry) {
+                const cleanName = String(inquiry.sender_name || '').trim();
+                const cleanEmail = String(inquiry.sender_email || '').trim();
+                const cleanType = String(inquiry.inquiry_type || 'Inquiry').trim();
+                const cleanMessage = String(inquiry.message || '').trim();
+
+                if (cleanName.length < 2 || cleanName.length > 100 ||
+                    cleanEmail.length < 5 || cleanEmail.length > 200 ||
+                    cleanType.length < 1 || cleanType.length > 100 ||
+                    cleanMessage.length < 5 || cleanMessage.length > 5000) {
+                    throw new Error('Please check the form fields and try again.');
+                }
+
+                return addDoc(collection(db, 'portfolio_inquiries'), {
+                    sender_name: cleanName,
+                    sender_email: cleanEmail,
+                    inquiry_type: cleanType,
+                    message: cleanMessage,
+                    created_at: new Date().toISOString(),
+                    createdAt: serverTimestamp()
+                });
+            };
+
+            window.__resolvePortfolioFirebase?.(true);
+            console.info('Portfolio Firebase connection initialized.');
+        } catch (error) {
+            console.error('Portfolio Firebase initialization failed:', error);
+            window.__resolvePortfolioFirebase?.(false);
+        }
+    </script>
+
 </body>
 </html>
